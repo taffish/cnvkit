@@ -8,6 +8,14 @@ CNVkit detects and visualizes copy number variation in targeted, exome, whole-ge
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+CNVkit 0.9.14 uses `cnvkit.py` for copy-number analysis and plotting. The release includes hg19 and hg38 interval files and hg38 annotations. Supply project-specific references separately.
+
+- `guess_baits.py` and `reference2targets.py` recover target regions. `cnv_updater.py` and `skg_convert.py` convert tables.
+- `cnv_annotate.py` and `cnv_gene_info.py` handle gene annotations. `cnv_expression_correlate.py` and `genome_instability_index.py` summarize associations and instability.
+- The updated `snpfilter.sh` uses BCFtools for variant calls and writes `_snps.vcf`, `sites.txt` and `calls.vcf` in the working directory. Existing files with these names can be overwritten.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
