@@ -8,7 +8,7 @@ CNVkit is developed by the [CNVkit project](https://cnvkit.readthedocs.io/en/sta
 
 **TAFFISH Tool** · `cnvkit` · `0.9.14-r1`
 
-📖 **Usage guide** — Explore commands and parameters on [TAFFISH Hub](https://taffish.github.io/en/apps/cnvkit/0.9.14-r1/).\
+📖 **Usage guide** — See how to install and use this version on [TAFFISH Hub](https://taffish.github.io/en/apps/cnvkit/0.9.14-r1/).\
 📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/cnvkit) and [GHCR](https://github.com/taffish/cnvkit/pkgs/container/cnvkit).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
