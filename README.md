@@ -2,9 +2,14 @@
 
 CNVkit detects and visualizes copy number variation in targeted, exome, whole-genome and RNA sequencing data.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+CNVkit is developed by the [CNVkit project](https://cnvkit.readthedocs.io/en/stable/). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `cnvkit` · `0.9.14-r1` · [Upstream](https://cnvkit.readthedocs.io/en/stable/) · [TAFFISH Hub](https://taffish.github.io/en/apps/cnvkit/0.9.14-r1/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `cnvkit` · `0.9.14-r1`
+
+📖 **Usage guide** — Explore commands and parameters on [TAFFISH Hub](https://taffish.github.io/en/apps/cnvkit/0.9.14-r1/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/cnvkit) and [GHCR](https://github.com/taffish/cnvkit/pkgs/container/cnvkit).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
